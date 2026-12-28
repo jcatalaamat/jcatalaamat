@@ -1,18 +1,18 @@
-### jordi amat
+## Jordi Amat
 
-senior full-stack engineer, former cto. 15+ years shipping production systems.
+Senior full-stack engineer. Building production software since 2013.
 
-building products with **react**, **react native**, **typescript**, **node.js**, **python**, **django**, **postgresql**, and **aws**. currently running 20+ AI agent sessions to build, deploy, and maintain software autonomously.
+**Stack:** React, React Native, TypeScript, Node.js, Python/Django, C#/.NET, GraphQL, PostgreSQL and AWS.
 
-**now:** cto at [sherppi](https://sherppi.app) — tourism-tech platform with AI-powered city exploration. django + react native + expo.
+**Now:** [Aldea Events](https://aldea.events): send a flyer on WhatsApp and AI turns it into an event. Node.js, SQLite, Twilio, Railway.
 
-**before:** hostology (saas), tinto (wellness startup, cto), just insurance (insurtech), movebubble (proptech), pwc (enterprise), mrw (logistics).
+**Before:** Sherppi, Hostology, Tinto, Just Insurance, Movebubble, PwC, MRW.
 
-**open source:**
-- [ai-marketing-claude](https://github.com/jcatalaamat/ai-marketing-claude) — 15 marketing skills for claude code with parallel subagents
-- [global-ecovillage-connection](https://github.com/jcatalaamat/global-ecovillage-connection) — interactive world map for eco-villages. next.js, supabase, leaflet
-- [ecstatic-sunday](https://github.com/jcatalaamat/ecstatic-sunday) — forkable next.js portal for ecstatic dance communities
+**Code to look at**
 
-```
-oaxaca, mexico · remote · jordiamat.com
-```
+- [approval-gate-mcp](https://github.com/jcatalaamat/approval-gate-mcp): an MCP server with tenant isolation, a human approval gate, a budget cap and an audit log
+- [claude-code-ralph-template](https://github.com/jcatalaamat/claude-code-ralph-template): a template for running Claude Code on a written spec
+
+**Available for remote contracts:** full-time or 2–3 days a week, UK/CET hours. EU citizen, UK settled status.
+
+[jordiamat.com](https://jordiamat.com) | [CV](https://jordiamat.com/cv) | [LinkedIn](https://www.linkedin.com/in/byjordiamat/) | jordi@jordiamat.com
